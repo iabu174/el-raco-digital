@@ -1,0 +1,337 @@
+/* =========================================================
+   FULL D'ESTILS PRINCIPAL - EL RACÓ DIGITAL
+   Assignatura: Disseny d'Interfícies Web (DAM1)
+   ========================================================= */
+
+/* 1. SELECTOR UNIVERSAL I VARIABLES DE COLOR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. SELECTORS D'ETIQUETA (BÀSICS) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f4f1ea;
+}
+
+h1, h2, h3 {
+    color: #2c1e16;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #8b5a2b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 3. SELECTORS D'IDENTIFICADOR (#ID) */
+#capcalera-principal {
+    background-color: #2c1e16;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+#capcalera-principal h1 {
+    color: #f4d03f;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+#menu-principal {
+    background-color: #4a3525;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* SELECTORS DESCENDENTS */
+#menu-principal ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#menu-principal ul li a {
+    display: block;
+    color: #ffffff;
+    padding: 15px 25px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#menu-principal ul li a:hover,
+#menu-principal ul li a.actiu {
+    background-color: #8b5a2b;
+    text-decoration: none;
+}
+
+#peu-pagina {
+    background-color: #2c1e16;
+    color: #dddddd;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+#peu-pagina a {
+    color: #f4d03f;
+}
+
+/* 4. SELECTORS DE CLASSE (.CLASSE) */
+.contenidor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.subtitol {
+    font-size: 1.1rem;
+    color: #e0d6cc;
+}
+
+section, aside {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.imatge-contenidor {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.imatge-contenidor img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #666666;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+.video-wrapper video {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+/* LLISTES I SUBLLISTES */
+.llista-serveis {
+    margin-left: 25px;
+}
+
+.llista-serveis > li {
+    margin-bottom: 15px;
+}
+
+.llista-serveis ul, .llista-serveis ol {
+    margin-left: 25px;
+    margin-top: 8px;
+}
+
+/* TAULA DE TARIFES */
+.taula-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #4a3525;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f6f0;
+}
+
+/* GRID PER A SOBRE NOSALTRES */
+.valors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.targeta-valor {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 4px solid #8b5a2b;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* FORMULARI DE CONTACTE */
+.formulari-contacte {
+    max-width: 650px;
+}
+
+.camp-formulari {
+    margin-bottom: 15px;
+}
+
+.camp-formulari label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.camp-formulari input,
+.camp-formulari select,
+.camp-formulari textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.camp-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.camp-checkbox input {
+    margin-top: 5px;
+}
+
+.boto-enviar {
+    background-color: #4a3525;
+    color: #ffffff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.boto-enviar:hover {
+    background-color: #8b5a2b;
+}
+
+.caixa-legal {
+    background-color: #f9f6f0;
+    border-left: 4px solid #4a3525;
+    font-size: 0.9rem;
+}
+
+.caixa-legal ul {
+    margin-left: 20px;
+}
+
+/* BANNER DE GALETES (COOKIES) */
+.banner-cookies {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #222222;
+    color: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 999;
+    font-size: 0.9rem;
+}
+
+.banner-cookies p {
+    margin: 0;
+}
+
+.banner-cookies a {
+    color: #f4d03f;
+}
+
+.banner-cookies button {
+    background-color: #f4d03f;
+    color: #222222;
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   5. DISSENY RESPONSIVE (3 MIDES: GRAN, TAULETA I SMARTPHONE)
+   ========================================================= */
+
+/* MIDA 1: PANTALLA GRAN / ESCRIPTORI (> 1024px) - Estils base aplicats */
+
+/* MIDA 2: TAULETA (entre 768px i 1024px) */
+@media screen and (max-width: 1024px) {
+    .contenidor {
+        max-width: 95%;
+    }
+
+    .valors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MIDA 3: SMARTPHONE (< 768px) */
+@media screen and (max-width: 767px) {
+    #capcalera-principal h1 {
+        font-size: 1.8rem;
+    }
+
+    #menu-principal ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #menu-principal ul li a {
+        padding: 12px;
+        border-bottom: 1px solid #5c4330;
+    }
+
+    .valors-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .banner-cookies {
+        flex-direction: column;
+        text-align: center;
+    }
+}

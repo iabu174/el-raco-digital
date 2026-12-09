@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <!-- METADADES BÀSIQUES I SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="El Racó Digital: Cafeteria d'especialitat i espai de coworking a Tarragona. Connexió d'alta velocitat, cafè artesà i sales de reunions.">
+    <meta name="keywords" content="coworking, cafeteria, Tarragona, teletreball, cafè especialitat, El Racó Digital">
+    <meta name="author" content="El Teu Nom i Cognom">
+    <meta name="robots" content="index, follow">
+
+    <!-- METADADES OPEN GRAPH (Xarxes Socials) -->
+    <meta property="og:title" content="El Racó Digital - Cafeteria & Coworking">
+    <meta property="og:description" content="El teu espai ideal per treballar, estudiar i gaudir del millor cafè.">
+    <meta property="og:type" content="website">
+
+    <title>Inici | El Racó Digital - Cafeteria &amp; Coworking</title>
+
+    <!-- VINCULACIÓ DEL FULL D'ESTILS CSS EXTERN -->
+    <link rel="stylesheet" href="estils.css">
+
+    <!-- SEMÀNTICA WEB: SCHEMA.ORG (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "El Racó Digital",
+      "description": "Cafeteria d'especialitat i espai de coworking tecnològic.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rambla Nova, 45",
+        "addressLocality": "Tarragona",
+        "postalCode": "43001",
+        "addressCountry": "ES"
+      },
+      "telephone": "+34 977 12 34 56",
+      "openingHours": "Mo-Fr 08:00-20:00"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- CAPÇALERA SEMÀNTICA -->
+    <header id="capcalera-principal">
+        <div class="contenidor">
+            <h1>El Racó Digital</h1>
+            <p class="subtitol">Cafeteria d'especialitat &amp; Espai Coworking</p>
+        </div>
+    </header>
+
+    <!-- MENÚ PRINCIPAL DE NAVEGACIÓ (4 ÍTEMS OBLIGATORIS) -->
+    <nav id="menu-principal" aria-label="Navegació principal">
+        <ul>
+            <li><a href="index.html" class="actiu">Inici</a></li>
+            <li><a href="serveis.html">Serveis</a></li>
+            <li><a href="nosaltres.html">Sobre Nosaltres</a></li>
+            <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTINGUT PRINCIPAL -->
+    <main class="contenidor">
+        
+        <!-- SECCIÓ DE BENVINGUDA -->
+        <section class="seccio-destacada">
+            <h2>Benvinguts al teu nou espai de treball i inspiració</h2>
+            <p>A <strong>El Racó Digital</strong> combinem l'aroma del millor cafè acabat de moldre amb un entorn tecnològic preparat per a professionals, estudiants i creatius.</p>
+            
+            <!-- IMATGE 1 -->
+            <figure class="imatge-contenidor">
+                <img src="https://picsum.photos/id/42/900/400" alt="Taula de treball de fusta amb cafè i ordinador portàtil a El Racó Digital">
+                <figcaption>Zona principal de coworking amb llum natural i fibra òptica simètrica.</figcaption>
+            </figure>
+        </section>
+
+        <!-- SECCIÓ MULTIMÈDIA (VÍDEO HTML5) -->
+        <section class="seccio-video">
+            <h2>Coneix el nostre ambient en moviment</h2>
+            <p>Descobreix com és un dia habitual a les nostres instal·lacions:</p>
+            
+            <!-- VÍDEO OBLIGATORI -->
+            <div class="video-wrapper">
+                <video controls poster="https://picsum.photos/id/225/800/450">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    El teu navegador no suporta l'etiqueta de vídeo HTML5.
+                </video>
+            </div>
+        </section>
+
+        <!-- SECCIÓ D'ENLLAÇOS EXTERNS D'INTERÈS -->
+        <aside class="recursos-externs">
+            <h3>Recursos i Comunitat</h3>
+            <p>Si t'interessa el món del teletreball i la cultura del cafè, et recomanem visitar:</p>
+            <ul>
+                <li><a href="https://www.coworkingspain.es/" target="_blank" rel="noopener noreferrer">Comunitat Coworking Spain (Informació del sector)</a></li>
+                <li><a href="https://sca.coffee/" target="_blank" rel="noopener noreferrer">Specialty Coffee Association (Cultura del cafè)</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- AVÍS DE GALETES (COMPLIMENT LOPD / RGPD) -->
+    <div id="avis-cookies" class="banner-cookies">
+        <p>Utilitzem galetes (cookies) pròpies i de tercers per millorar la teva experiència de navegació d'acord amb el RGPD. 
+        <a href="contacte.html#privadesa">Més informació</a>.</p>
+        <button type="button" onclick="document.getElementById('avis-cookies').style.display='none'">Acceptar galetes</button>
+    </div>
+
+    <!-- PEU DE PÀGINA SEMÀNTIC -->
+    <footer id="peu-pagina">
+        <p>&copy; 2026 El Racó Digital - Projecte Web DAM1. Tots els drets reservats.</p>
+        <p><a href="contacte.html#privadesa">Política de Privadesa i Avís Legal (LOPD/RGPD)</a></p>
+    </footer>
+
+</body>
+</html>

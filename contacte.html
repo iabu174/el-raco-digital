@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta amb El Racó Digital per reservar taula o sala de reunions. Consulta la nostra política de privadesa RGPD.">
+    <meta name="keywords" content="contacte, reserva coworking, privadesa LOPD RGPD">
+    <meta name="author" content="El Teu Nom i Cognom">
+    <title>Contacte | El Racó Digital</title>
+    <link rel="stylesheet" href="estils.css">
+</head>
+<body>
+
+    <header id="capcalera-principal">
+        <div class="contenidor">
+            <h1>El Racó Digital</h1>
+            <p class="subtitol">Cafeteria d'especialitat &amp; Espai Coworking</p>
+        </div>
+    </header>
+
+    <nav id="menu-principal" aria-label="Navegació principal">
+        <ul>
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="serveis.html">Serveis</a></li>
+            <li><a href="nosaltres.html">Sobre Nosaltres</a></li>
+            <li><a href="contacte.html" class="actiu">Contacte</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenidor">
+        <section>
+            <h2>Contacta i Reserva el teu Espai</h2>
+            <p>Omple el següent formulari i et respondrem en menys de 24 hores:</p>
+
+            <!-- FORMULARI DE CONTACTE AMB CONSENTIMENT EXPLÍCIT LOPD/RGPD -->
+            <form action="#" method="post" class="formulari-contacte">
+                <div class="camp-formulari">
+                    <label for="nom">Nom i Cognoms *</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ex: Laura Martí" required>
+                </div>
+
+                <div class="camp-formulari">
+                    <label for="email">Correu Electrònic *</label>
+                    <input type="email" id="email" name="email" placeholder="laura@exemple.cat" required>
+                </div>
+
+                <div class="camp-formulari">
+                    <label for="servei">Servei d'interès</label>
+                    <select id="servei" name="servei">
+                        <option value="passi-dia">Passi de Dia Coworking</option>
+                        <option value="abonament">Abonament Mensual</option>
+                        <option value="sala">Reserva Sala de Reunions</option>
+                        <option value="altres">Altres consultes</option>
+                    </select>
+                </div>
+
+                <div class="camp-formulari">
+                    <label for="missatge">Missatge o data de reserva *</label>
+                    <textarea id="missatge" name="missatge" rows="5" placeholder="Escriu aquí la teva consulta..." required></textarea>
+                </div>
+
+                <!-- CHECKBOX OBLIGATORI DE CONSENTIMENT EXPLÍCIT (RGPD) -->
+                <div class="camp-checkbox">
+                    <input type="checkbox" id="lopd" name="lopd" required>
+                    <label for="lopd">He llegit i accepto la <a href="#privadesa">Política de Privadesa</a> i dono el meu consentiment exprés per al tractament de les meves dades personals.</label>
+                </div>
+
+                <button type="submit" class="boto-enviar">Enviar Sol·licitud</button>
+            </form>
+        </section>
+
+        <!-- INFORMACIÓ LEGAL LOPD / RGPD -->
+        <section id="privadesa" class="caixa-legal">
+            <h3>Informació Bàsica sobre Protecció de Dades (LOPDGDD i RGPD)</h3>
+            <p>En compliment del Reglament (UE) 2016/679 (RGPD) aplicable des del 25 de maig de 2018 i de la Llei Orgànica 3/2018 (LOPDGDD), t'informem:</p>
+            <ul>
+                <li><strong>Responsable del tractament:</strong> El Racó Digital S.L. (Rambla Nova 45, Tarragona).</li>
+                <li><strong>Finalitat:</strong> Gestionar les consultes i reserves enviades a través del formulari web.</li>
+                <li><strong>Legitimació:</strong> Consentiment explícit de l'interessat (casella de verificació).</li>
+                <li><strong>Drets:</strong> Pots accedir, rectificar i suprimir les teves dades enviant un correu a <em>privadesa@elracodigital.cat</em>.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="peu-pagina">
+        <p>&copy; 2026 El Racó Digital - Projecte Web DAM1. Tots els drets reservats.</p>
+    </footer>
+
+</body>
+</html>
